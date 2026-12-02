@@ -1,0 +1,17 @@
+transformers
+sentencepiece
+faster-whisper
+fastapi
+uvicorn[standard]
+python-multipart
+requests
+librosa
+soundfile
+noisereduce
+numpy
+datasets<4.0
+huggingface_hub
+jiwer
+sacrebleu
+indic-nlp-library
+pytest
